@@ -7,11 +7,11 @@
 <h1>기획</h1>
   <ul>
     <li><a href="">Requirements</a></li>
-    <li><a href="">DB schema</a></li>
-    <li><a href="">Prototype</a></li>
     <li><a href="">Wireframe</a></li>
+    <li><a href="">Prototype</a></li>
     <li><a href="">UI Design</a></li>
+    <li><a href="">DB schema</a></li>
+    <li><a href="">API</a></li>
     <li><a href="">Flow chart</a></li>
     <li><a href="">Architecture</a></li>
-    <li><a href="">API</a></li>
   </ul>
