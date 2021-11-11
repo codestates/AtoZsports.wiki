@@ -36,7 +36,7 @@
 
 * Position: <img src="https://img.shields.io/badge/BackEnd-Green"/></a>
 * Roles: Team Member
-* Stack: node.js
+* Stack:
 
 <details>
 <summary>Contribution</summary>
