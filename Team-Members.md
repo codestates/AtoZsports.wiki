@@ -67,7 +67,11 @@
 
 * Position: <img src="https://img.shields.io/badge/FrontEnd-blue"/></a>
 * Roles: Team Member
-* Stack: 
+* Stack: <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/> </a> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/styled-components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React%20Router&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/axios-purple"/>
 
 <details>
 <summary>Contribution</summary>
@@ -85,7 +89,11 @@
 
 * Position: <img src="https://img.shields.io/badge/FrontEnd-blue"/></a>
 * Roles: Team Member
-* Stack: 
+* Stack: <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/> </a> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/styled-components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React%20Router&logoColor=white"/> </a>
+<img src="https://img.shields.io/badge/axios-purple"/>
 
 <details>
 <summary>Contribution</summary>
