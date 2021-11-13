@@ -63,7 +63,7 @@
 
 *** 
 ## 신승민 <a href="https://github.com/shinseungmin-kor" target="_blank"><img src="https://img.shields.io/badge/shinseungmin-kor-grey?style=flat-square&logo=Github&logoColor=white"/></a>
-<img src="" width="150" />
+<img src="https://user-images.githubusercontent.com/59719552/141601823-b1b3dc60-c9bd-4e00-87d9-840b47d4c5e8.jpg" width="150" />
 
 * Position: <img src="https://img.shields.io/badge/FrontEnd-blue"/></a>
 * Roles: Team Member
