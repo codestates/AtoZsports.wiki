@@ -11,5 +11,6 @@
     <li><a href="https://github.com/codestates/AtoZsports/wiki/UI-Design">UI Design</a></li>
     <li><a href="https://github.com/codestates/AtoZsports/wiki/DB-schema">DB schema</a></li>
     <li><a href="https://github.com/codestates/AtoZsports/wiki/API">API</a></li>
+    <li><a href="https://github.com/codestates/AtoZsports/wiki/flow-chart">flow chart</a></li>
     <li><a href="https://github.com/codestates/AtoZsports/wiki/Architecture">Architecture</a></li>
   </ul>
