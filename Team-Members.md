@@ -111,13 +111,55 @@
 
 * Position: <img src="https://img.shields.io/badge/FrontEnd-blue"/></a>
 * Roles: Team Member
-* Stack: <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> <img src="https://img.shields.io/badge/styled-components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/> <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React%20Router&logoColor=white"/> <img src="https://img.shields.io/badge/axios-purple?style=flat-square"/>
+* Stack: <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=white"/> <img src="https://img.shields.io/badge/Redux-persist-764ABC?style=flat-square&logo=Redux&logoColor=white"/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> <img src="https://img.shields.io/badge/styled-components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/> <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React%20Router&logoColor=white"/> <img src="https://img.shields.io/badge/axios-purple?style=flat-square"/>
 
 <details>
 <summary>Contribution</summary>
 
  * Basic
-
+   - 아이디어 회의
+   - (Figma) 와이어프레임
+   - (Figma) UI 디자인 (데스트탑, 모바일)
  * Front
-
+   - 로그인 모달
+     - 일반 로그인 유효성 검사 구현
+     - 구글 소셜 로그인 구현
+     - 카카오 소셜 로그인 구현
+     - 목업 & CSS
+     - 모바일 반응형 구현
+   - 회원가입 페이지
+     - 회원가입 유효성 검사 구현
+     - 유효성 검사 메시지 구현
+     - 비밀번호, 핸드폰, 이메일 정규표현식 적용
+     - 목업 & CSS
+     - 모바일 반응형 구현
+   - 게시글 페이지
+     - 카카오 지도 & 마커 구현
+     - 즐겨찾기 구현
+     - 모집중 & 모집완료 전환 구현
+     - 수정 & 삭제 구현
+     - 목업 & CSS
+     - 모바일 반응형 구현
+   - 매치리스트 페이지
+     - 캘린더(DatePicker & moment) 구현
+     - 시작 & 종료 드롭박스 구현
+     - 카드 페이지네이션 구현
+     - 목업 &  CSS
+     - 모바일 반응형 구현
+   - 리뷰 페이지
+     - 카카오 지도 & 마커 구현
+     - 리뷰 페이지네이션 구현
+     - 지역별 지도 필터 구현
+     - 리뷰 별점 기능 구현
+     - 리뷰 별점 수정 기능 구현
+     - 리뷰 작성 기능 구현
+     - 리뷰 수정, 삭제 구현
+     - 목업 & CSS
+     - 모바일 반응형 구현
+   - 맵 페이지
+     - 카카오 지도 & 마커 구현
+     - 지도 검색 & 리스트 구현
+     - 마커 & 리스트 선택시 모달 구현
+     - 목업 & CSS 구현
+     - 모바일 반응형 구현
 </details>
