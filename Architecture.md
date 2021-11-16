@@ -1,3 +1,3 @@
 # Architecture
 
-![AtoZ_-_Sports](https://user-images.githubusercontent.com/59719552/138539531-918f2656-efa6-41a6-90a9-37f71aa09802.png)
+![AtoZ](https://user-images.githubusercontent.com/59719552/141887482-c266e648-de8e-4f8a-b006-63ee8ac2ba16.png)
